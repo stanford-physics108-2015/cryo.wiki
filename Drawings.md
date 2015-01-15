@@ -11,6 +11,6 @@ Parts:
 3. Magnet;
 4. Vacuum chamber;
 5. Sample holder;
-6. Sample (paramagnetic salt);
+6. Sample in container (paramagnetic salt pill);
 7. Heat switch;
 8. Thermometer.
