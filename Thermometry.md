@@ -1,4 +1,4 @@
-Rick recommends Lakeside Cryotronics.
+Rick recommends Lakeshore Cryotronics.
 
 ## Caveats
 
