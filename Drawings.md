@@ -14,3 +14,9 @@ Parts:
 6. Sample in container (paramagnetic salt pill);
 7. Heat switch;
 8. Thermometer.
+
+# Vectorized form
+
+Here's an initial vector drawing of the same setup. Everything should be roughly to scale, assuming we use the commercial magnet. This exact design would accommodate 8.4 cc of salt. If that's CPA, that corresponds to 0.03 mol.
+
+<img src="http://stanford.edu/~bvlehm/basic.svg" height="700" width="370" />
