@@ -2,7 +2,7 @@ We have two magnets available. Both are superconducting, and we have supporting 
 
 In particular, consider the following plot:
 
-![](http://stanford.edu/~bvlehm/T_vs_B.svg)
+![](http://stanford.edu/~bvlehm/T_vs_B.png)
 
 This shows the minimum temperature we can (ideally) reach in a CPA sample by demagnetizing from *B* on the *x*-axis to zero field. (Note the log scale.) There's clearly a point of diminishing returns here: our heat leak is probably going to prevent us from reaching sub-100 mK temperatures anyway, and we can see that the commercial magnet is sufficient to get us down to 200 mK even if we only run it at the factory-spec 0.5 T. If we run it at 1.5 T, we can get below 100 mK in principle.
 
