@@ -27,4 +27,4 @@ Here's a revised and labeled drawing with the thermometer mount drawn. The salt 
 
 # After machinist comments
 
-<img src="http://stanford.edu/~bvlehm/basic2.svg" height="1001" width="606" />
+<img src="http://stanford.edu/~bvlehm/basic3.svg" height="1001" width="606" />
