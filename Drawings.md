@@ -24,3 +24,7 @@ Here's an initial vector drawing of the same setup. Everything should be roughly
 Here's a revised and labeled drawing with the thermometer mount drawn. The salt pill is 5 cc in this version.
 
 <img src="http://stanford.edu/~bvlehm/basic2.svg" height="700" width="602" />
+
+# After machinist comments
+
+<img src="http://stanford.edu/~bvlehm/basic3.svg" height="1001" width="606" />
