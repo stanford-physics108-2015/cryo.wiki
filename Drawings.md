@@ -28,3 +28,9 @@ Here's a revised and labeled drawing with the thermometer mount drawn. The salt 
 # After machinist comments
 
 <img src="http://stanford.edu/~bvlehm/round_2_v_1.svg" height="1001" width="606" />
+
+# 2015-01-28 10:07:35 PM PST
+
+![](http://i.imgur.com/TuCHlrV.jpg)
+
+Original: <http://i.imgur.com/y1kuvYr.jpg>
