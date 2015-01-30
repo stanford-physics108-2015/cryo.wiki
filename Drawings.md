@@ -2,6 +2,12 @@
 
 PDF available at <http://1drv.ms/1vc32nM> or in Dropbox as `Images/20150129-final-drawings-v0.1.pdf`.
 
+![1](http://i.imgur.com/S0gStGc.png)
+![2](http://i.imgur.com/DClwArZ.png)
+![3](http://i.imgur.com/qSX7OYQ.png)
+![4](http://i.imgur.com/AeNDUDf.png)
+![5](http://i.imgur.com/rNuVVYG.png)
+
 ---
 
 # Legacy
