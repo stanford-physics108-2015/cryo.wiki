@@ -1,3 +1,17 @@
+## Pre-final drawings, 29 Jan 2015
+
+<img src="http://stanford.edu/~bvlehm/svg/vacuum_bottom.svg" height="930" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/support_strut.svg" height="700" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/annular_isolator.svg" height="700" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/magnet_mount.svg" height="700" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/thermal_contact_rod.svg" height="700" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/heat_switch_plate" height="700" width="500" />
+<img src="http://stanford.edu/~bvlehm/svg/vacuum_top.svg" height="700" width="500" />
+
+In summary, the machinists are going to *hate* us. Putting it all together:
+
+<img src="http://stanford.edu/~bvlehm/svg/schematic.svg" height="1000" width="500" />
+
 ## 2015-01-29 4:56:19 PM PST
 
 PDF available at <http://1drv.ms/1vc32nM> or in Dropbox as `Images/20150129-final-drawings-v0.1.pdf`.
