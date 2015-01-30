@@ -1,4 +1,12 @@
-# Initial design drawings
+## 2015-01-29 4:56:19 PM PST
+
+PDF available at <http://1drv.ms/1vc32nM> or in Dropbox as `Images/20150129-final-drawings-v0.1.pdf`.
+
+---
+
+# Legacy
+
+## Initial design drawings
 
 <img src="http://i.imgur.com/LOTnfWH.jpg" height="600" width="500" />
 
@@ -15,7 +23,7 @@ Parts:
 7. Heat switch;
 8. Thermometer.
 
-# Vectorized form
+## Vectorized form
 
 Here's an initial vector drawing of the same setup. Everything should be roughly to scale, assuming we use the commercial magnet. This exact design would accommodate 8.4 cc of salt. If that's CPA, that corresponds to 0.03 mol.
 
@@ -25,11 +33,11 @@ Here's a revised and labeled drawing with the thermometer mount drawn. The salt 
 
 <img src="http://stanford.edu/~bvlehm/basic2.svg" height="700" width="602" />
 
-# After machinist comments
+## After machinist comments
 
 <img src="http://stanford.edu/~bvlehm/round_2_v_1.svg" height="1001" width="606" />
 
-# 2015-01-28 10:07:35 PM PST
+## 2015-01-28 10:07:35 PM PST
 
 ![](http://i.imgur.com/TuCHlrV.jpg)
 
