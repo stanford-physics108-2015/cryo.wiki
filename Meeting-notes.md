@@ -8,11 +8,13 @@
 
 — Recorded by Rex
 
+---
+
 Electronics:
 
 * Programmer: AMI 420 Power Supply Programmer (protection against quenching);
 
-* Dumb power supplies to consider: 
+* Dumb power supplies to consider for the magnet:
 
   - HP/Agilent 6031A Autoranging System DC Power Supplies (120A);
   - Agilent E3633A DC Power Supplies (20A).
