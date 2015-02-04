@@ -16,11 +16,17 @@ From [wikipedia](http://en.wikipedia.org/wiki/Superconducting_magnet#Operation):
 # GPIB Oscilloscope Interface
 
 The interface operates with the oscilloscope in three stages:
+
         1.  Read the waveform on the oscilloscope
+
             - Use the `:DIGitize CHANnel{1|2|3|4}` command.
+
         2.  Write a measurement to the oscilloscope buffer.
+
             - Use the `:MEASure:` command
+
         3.  Obtain the measured value from the oscilloscope buffer.
+
             - Use the `pyvisa.ask()` method, with the query form of the MEASure command in step 2.
 
 In order to make multiple measurements, it is necessary to re-digitize the waveform.  This reads the new waveform and allows new measurements to be made.
