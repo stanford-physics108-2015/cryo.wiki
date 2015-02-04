@@ -12,3 +12,15 @@ For resistance measurement, we must account for the resistance of the wire itsel
 The maximum current and speed at which we turn on the magnet will be restricted to avoid the magnet "going normal." - Patrick
 From [wikipedia](http://en.wikipedia.org/wiki/Superconducting_magnet#Operation):
 >Any change to the current through the magnet must be done very slowly, first because electrically the magnet is a large inductor and an abrupt current change will result in a large voltage spike across the windings, and more importantly because fast changes in current can cause eddy currents and mechanical stresses in the windings that can precipitate a quench (see below).
+
+# GPIB Oscilloscope Interface
+
+The interface operates with the oscilloscope in three stages:
+        1.  Read the waveform on the oscilloscope
+            - Use the `:DIGitize CHANnel{1|2|3|4}` command.
+        2.  Write a measurement to the oscilloscope buffer.
+            - Use the `:MEASure:` command
+        3.  Obtain the measured value from the oscilloscope buffer.
+            - Use the `pyvisa.ask()` method, with the query form of the MEASure command in step 2.
+
+In order to make multiple measurements, it is necessary to re-digitize the waveform.  This reads the new waveform and allows new measurements to be made.
