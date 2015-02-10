@@ -7,9 +7,10 @@ Another option is to use an [Arduino for analog-digital conversion](http://ardui
 # Thermometer Electronics
 For resistance measurement, we must account for the resistance of the wire itself at its various temperatures down into the cryostat. This will be less of a problem if the wire is attached to the thermometer during the entire experiment (i.e. if the wire is in thermal equilibrium with the thermometer itself during the experiment). 
 
+If we measure with AC current, we can use a lockin as a function generator in series with a large resister (i.e. create a current source). This increases signal to noise for the measurement.
 
 # Magnet Electronics
-The maximum current and speed at which we turn on the magnet will be restricted to avoid the magnet "going normal." - Patrick
+The maximum current and speed at which we turn on the magnet will be restricted to avoid the magnet "going normal." - Patrick  
 From [wikipedia](http://en.wikipedia.org/wiki/Superconducting_magnet#Operation):
 >Any change to the current through the magnet must be done very slowly, first because electrically the magnet is a large inductor and an abrupt current change will result in a large voltage spike across the windings, and more importantly because fast changes in current can cause eddy currents and mechanical stresses in the windings that can precipitate a quench (see below).
 
