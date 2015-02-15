@@ -38,10 +38,10 @@ link to manual: http://www.thinksrs.com/downloads/PDFs/Manuals/SR830m.pdf
 
 There are two main commands to use with the GPIB: inst.write() and inst.ask().  The write command is used to set initial conditions in the lockin, and also to manipulate the buffer data storage.  The ask command can be used to read individual measurements from the device. Below is a list of the most useful commands:
 
-inst.ask('OUTP ? 3') -- reads the DC voltage. The number 3 sets the type of measurement to make.  Page 5-15
-inst.ask('SEND ?') -- queries what type of buffer storage is being used: loop or 1 shot.  Page 5-13
-inst.ask('SRAT ?') -- queries the data sample rate.  Page 5-13
-inst.write('STRT') -- starts data collection in the buffer.  Page 5-13
-inst.write('PAUS') -- pauses data collection in buffer. Preserves buffer. Page 5-14
-inst.write('REST') -- resets and clears the data buffer.  Page 5-14
-inst.ask('TRCA ? #, #, #') -- reads measurements stored in the buffer.  Page 5-16
+* `inst.ask('OUTP ? 3')` -- reads the DC voltage. The number 3 sets the type of measurement to make.  Page 5-15
+* `inst.ask('SEND ?')` -- queries what type of buffer storage is being used: loop or 1 shot.  Page 5-13
+* `inst.ask('SRAT ?')` -- queries the data sample rate.  Page 5-13
+* `inst.write('STRT')` -- starts data collection in the buffer.  Page 5-13
+* `inst.write('PAUS')` -- pauses data collection in buffer. Preserves buffer. Page 5-14
+* `inst.write('REST')` -- resets and clears the data buffer.  Page 5-14
+* `inst.ask('TRCA ? #, #, #')` -- reads measurements stored in the buffer.  Page 5-16
